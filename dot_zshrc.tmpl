@@ -122,6 +122,8 @@ ulimit -n 1024
 alias brew="env PATH=${PATH//$(pyenv root)\/shims:/} brew"
 alias le='ssh brad@{{ .server }}'
 export PATH="$(brew --prefix rustup)/bin:$PATH"
+# this path is for pipx executables
+export PATH="$PATH:/Users/bmw/.local/bin"
 {{ end -}}
 alias bu='brew update && brew upgrade'
 alias ls='ls --color=tty -v'
