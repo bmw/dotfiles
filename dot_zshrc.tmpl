@@ -121,7 +121,7 @@ alias le='ssh brad@{{ .server }}'
 # this path is for pipx executables
 export PATH="$PATH:/Users/bmw/.local/bin"
 {{ end -}}
-alias bu='brew update && brew upgrade'
+alias bu='brew update && brew upgrade --yes'
 alias ls='ls --color=tty -v'
 alias onescp='scp -o StrictHostKeyChecking=no -o "UserKnownHostsFile /dev/null"'
 alias onessh='ssh -o StrictHostKeyChecking=no -o "UserKnownHostsFile /dev/null"'
